@@ -1,4 +1,4 @@
-## Tips of Finder
+# Tips of Finder
 
 ### show all files
 `$ defaults write com.apple.finder AppleShowAllFiles -boolean true`
